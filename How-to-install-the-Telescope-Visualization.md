@@ -1,12 +1,12 @@
-1. Download and install Unity Hub
+1. Download and install [Unity Hub](https://unity3d.com/get-unity/download)
 2. In Unity Hub, install Unity 2019.2.3f1
 3. Log in to Unity Hub with your unity account
 ![](https://i.imgur.com/reQ0ico.gif)
 4. Activate a license
 ![](https://i.imgur.com/EmHg1Na.gif)
-5. Clone the GitHub repository
-   a. This project uses GitHub Desktop
-6. Download _assets.zip and _Libs.zip from google drive
+5. Clone the [Github repository](https://github.com/YCPRadioTelescope/TelescopeVisualization)
+   a. This project uses [GitHub Desktop](https://desktop.github.com/)
+6. Download _assets.zip and _Libs.zip from [google drive](https://drive.google.com/drive/folders/1GwZE6WpQ1bf7SgHdBp32Ts1FeBhr1n4A)
 7. Extract the contents of _Libs.zip to the \TelescopeVisualization\RadioTelescope
 ![](https://i.imgur.com/DWh8hOI.gif)
 8. Extract the contents of _assets.zip to the TelescopeVisualization\RadioTelescope\Assets
