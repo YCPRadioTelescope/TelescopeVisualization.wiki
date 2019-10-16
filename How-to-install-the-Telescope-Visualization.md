@@ -1,5 +1,6 @@
 1. Download and install [Unity Hub](https://unity3d.com/get-unity/download)
-2. In Unity Hub, install Unity 2019.2.3f1
+2. In Unity Hub, install Unity 2019.2.9f1
+![](https://i.imgur.com/2qhWKND.gif)
 3. Log in to Unity Hub with your unity account
 ![](https://i.imgur.com/reQ0ico.gif)
 4. Activate a license
