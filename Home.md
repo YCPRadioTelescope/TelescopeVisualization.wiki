@@ -1,3 +1,3 @@
 Welcome to the TelescopeVisualization wiki!
 
-Setup
+[Setup](https://github.com/YCPRadioTelescope/TelescopeVisualization/wiki/How-to-install-the-Telescope-Visualization)
