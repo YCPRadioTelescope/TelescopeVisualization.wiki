@@ -1,0 +1,10 @@
+In the radio telescope scene, navigate to OptionsMenu/ControlStation/Top/JointContainer/Joystick/Interactable.Primary_Grab.Secondary_swap/InteractionLogic/Interactable.GrabLogic/Interactable.GrabEvent.Stack/InputRecievers/
+![](https://imgur.com/SVUSQna)
+Select InputGameobjectGrab
+In the Inspector, in the Game Object Event Proxy Emitter, Add another game object to the Emitted script so that it looks like this
+![](https://imgur.com/11a0Iuh)
+Repeat the same thing but with InputGameObjectUngrab
+![](https://imgur.com/S3GM1Zi)
+Then Setup like this in the inspector
+![](https://imgur.com/e1lu5Jr)
+Make sure the checkbox is unchecked in the Grab object, and checked in the Ungrab object
