@@ -1,5 +1,5 @@
 In the radio telescope scene, navigate to OptionsMenu/ControlStation/Top/JointContainer/Joystick/Interactable.Primary_Grab.Secondary_swap/InteractionLogic/Interactable.GrabLogic/Interactable.GrabEvent.Stack/InputRecievers/
-![](https://imgur.com/SVUSQna)
+![](https://imgur.com/SVUSQna.png)
 Select InputGameobjectGrab
 In the Inspector, in the Game Object Event Proxy Emitter, Add another game object to the Emitted script so that it looks like this
 ![](https://imgur.com/11a0Iuh)
