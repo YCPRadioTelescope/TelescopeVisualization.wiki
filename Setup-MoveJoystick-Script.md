@@ -1,3 +1,6 @@
+The Inspector on the Script should looke similar to this.
+![](https://imgur.com/Ybw7FvG.png)
+
 In the radio telescope scene, navigate to OptionsMenu/ControlStation/Top/JointContainer/Joystick/Interactable.Primary_Grab.Secondary_swap/InteractionLogic/Interactable.GrabLogic/Interactable.GrabEvent.Stack/InputRecievers/
 ![](https://imgur.com/SVUSQna.png)
 Select InputGameobjectGrab
