@@ -8,5 +8,5 @@
 ### Programming Documentation
 * [MoveJoystick Script](https://github.com/YCPRadioTelescope/TelescopeVisualization/wiki/Setup-MoveJoystick-Script)
 
-## Building Projects
+### Building Projects
 * [Build Simulation](https://github.com/YCPRadioTelescope/TelescopeVisualization/wiki/Build-Simulation-software)
