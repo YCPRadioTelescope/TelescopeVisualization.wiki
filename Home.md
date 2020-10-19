@@ -14,3 +14,4 @@
 
 ### Using Unity
 * [Helpful Resources](https://github.com/YCPRadioTelescope/TelescopeVisualization/wiki/Helpful-Resources)
+* [Scripting](https://github.com/YCPRadioTelescope/TelescopeVisualization/wiki/Scripting)
