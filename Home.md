@@ -11,6 +11,7 @@
 
 ### Building Projects
 * [Build Simulation](https://github.com/YCPRadioTelescope/TelescopeVisualization/wiki/Build-Simulation-software)
+* [Controls](https://github.com/YCPRadioTelescope/TelescopeVisualization/wiki/Controls)
 
 ### Using Unity
 * [Helpful Resources](https://github.com/YCPRadioTelescope/TelescopeVisualization/wiki/Helpful-Resources)
