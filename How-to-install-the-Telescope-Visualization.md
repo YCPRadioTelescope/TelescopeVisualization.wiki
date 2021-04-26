@@ -14,3 +14,7 @@
 8. Extract the contents of assets.zip to the TelescopeVisualization\RadioTelescope\Assets
 ![](https://i.imgur.com/L9zTDQZ.gif)
 9. Open Unity and allow for assets and scripts to import (TAKES A LONG TIME)
+
+## Possible Errors You Can Run Into
+* Null reference exceptions
+   * This can happen on changing versions of the code, updating new code on top of old code which would "change" the references to the script objects and the game objects. To fix this, you need to drag the game object (top left panel) to the relevant script panel to update the reference
