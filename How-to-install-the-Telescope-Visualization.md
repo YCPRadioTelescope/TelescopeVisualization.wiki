@@ -7,7 +7,6 @@
 4. Activate a license
 ![](https://i.imgur.com/EmHg1Na.gif)
 5. Clone the [Github repository](https://github.com/YCPRadioTelescope/TelescopeVisualization)
-   a. This project uses [GitHub Desktop](https://desktop.github.com/)
 6. Download assets.zip and Library.zip from [google drive](https://drive.google.com/drive/folders/1D3SBOvuBo3r_OWXfRD45HdYQnSoED68K?usp=sharing)
 7. Extract the contents of Library.zip to the \TelescopeVisualization\RadioTelescope
 ![](https://i.imgur.com/DWh8hOI.gif)
