@@ -13,5 +13,5 @@ The following instructions are for how to setup the dev environment for the simu
 7. Extract the contents of library.zip to `...\RadioTelescope`.
 8. Extract the contents of assets.zip to `...\RadioTelescope\Assets`.
 9. Add the project to Unity Hub by going to Projects, Add, and navigating to the project folder you downloaded.
-10a. Open the project through Unity Hub and allow for assets and scripts to import. This can take a long time the first time it is done, even on more powerful computers.
-10b. The project can also be opened by navigating to `...\RadioTelescope\Assets\Scenes` and opening Simulator.unity.
+10. Open the project through Unity Hub and allow for assets and scripts to import. This can take a long time the first time it is done, even on more powerful computers.
+11. The project can also be opened by navigating to `...\RadioTelescope\Assets\Scenes` and opening Simulator.unity.
