@@ -1,3 +1,5 @@
+The following instructions are for how to setup the dev environment for the educational game (both M&K and VR versions). These instructions are currently different than the simulation as they each use different versions of Unity right now. It is suggested that you keep the educational game and simulation in separate project folders as to avoid breaking them.
+
 1. Download and install [Unity Hub](https://unity3d.com/get-unity/download)
 2. In Unity Hub, install Unity 2019.2.3f
 ![](https://i.imgur.com/2qhWKND.gif)
